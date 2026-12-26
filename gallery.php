@@ -4,18 +4,20 @@ $activePage = 'gallery';
 $pageClass = 'gallery-page';
 include __DIR__ . '/include/header.php';
 ?>
-<section class="page-hero page-hero-gallery" id="top">
-  <div class="container">
-    <div class="eyebrow"><span></span> A LOOK AT MATERIAL &amp; FORM</div>
-    <h1>Surfaces that <em>shape spaces.</em></h1>
-    <p>A visual selection inspired by the materials and spaces we work around.</p>
-    <p>Browse the supplied brick, tile, concrete, manufacturing and paving images.</p>
-    <div class="page-hero-actions">
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> A LOOK AT MATERIAL &amp; FORM</div>
+      <h1>Surfaces that <em>shape spaces.</em></h1>
+      <p class="lead">A visual selection inspired by the materials and spaces we work around. Browse the supplied brick, tile, concrete, manufacturing and paving images.</p>
+      <div class="hero-actions">
       <a class="btn btn-dark" href="products.php">View manufacturing <span>↗</span></a>
       <a class="btn btn-outline" href="contact.php">Contact us</a>
+      </div>
+      <div class="hero-foot"><span class="spark">✦</span><span><b>Materials that shape spaces</b><small>A look at material and form</small></span></div>
     </div>
+    <?php include __DIR__ . '/include/hero-slider.php'; ?>
   </div>
-  <div class="page-hero-badge"><span aria-hidden="true">✦</span><div><b>Manufacturing with purpose</b><small>Building materials for everyday spaces</small></div></div>
 </section>
 <?php include __DIR__ . '/include/facts-strip.php'; ?>
 <section class="section gallery-section">
@@ -43,7 +45,7 @@ include __DIR__ . '/include/header.php';
 <section class="compact-section gallery-note-section">
   <div class="container gallery-note">
     <div><div class="eyebrow dark"><span></span> LOOKING FOR PRODUCT DETAILS?</div><h2>Let’s talk about <em>your project.</em></h2></div>
-    <p>Contact us for current product details and information about our registered categories.</p>
+    <p>Contact us for current product details and information about our manufacturing categories.</p>
     <a class="text-link" href="contact.php">Contact Jarral &amp; Bros <b>↗</b></a>
   </div>
 </section>
@@ -65,23 +67,24 @@ include __DIR__ . '/include/header.php';
 </section>
 <section class="compact-section gallery-categories">
   <div class="container compact-split">
-    <div><div class="eyebrow dark"><span></span> REGISTERED CATEGORIES</div><h2>Explore the <em>manufacturing scope.</em></h2></div>
+    <div><div class="eyebrow dark"><span></span> MANUFACTURING CATEGORIES</div><h2>Explore the <em>manufacturing scope.</em></h2></div>
     <div class="category-code-list"><a href="products.php">Refractory products <b>↗</b></a><a href="products.php">Ceramic products <b>↗</b></a><a href="products.php">Concrete &amp; cement products <b>↗</b></a></div>
   </div>
 </section>
 <section class="compact-section gallery-contact">
   <div class="container compact-split">
     <div><div class="eyebrow dark"><span></span> NEED VERIFIED INFORMATION?</div><h2>Ask us about <em>current products.</em></h2></div>
-    <p>Contact Jarral &amp; Bros to ask about registered categories and product details.</p>
+    <p>Contact Jarral &amp; Bros to ask about product categories and details.</p>
     <a class="btn btn-dark" href="contact.php">Contact us <span>↗</span></a>
   </div>
 </section>
 <section class="compact-section gallery-related">
   <div class="container compact-split">
     <div><div class="eyebrow dark"><span></span> EXPLORE MORE</div><h2>Get to know <em>the enterprise.</em></h2></div>
-    <p>Read about our registered activities, business background and quality priorities.</p>
+    <p>Read about our manufacturing activities, business background and quality priorities.</p>
     <div class="compact-link-list"><a href="about.php">About <b>↗</b></a><a href="quality.php">Quality <b>↗</b></a></div>
   </div>
 </section>
 <?php include __DIR__ . '/include/mission-vision.php'; ?>
+<?php include __DIR__ . '/include/shared-sections.php'; ?>
 <?php include __DIR__ . '/include/footer.php'; ?>

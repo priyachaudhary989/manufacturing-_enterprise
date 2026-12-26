@@ -3,18 +3,20 @@ $pageTitle = 'Quality | Jarral & Bros';
 $activePage = 'quality';
 include __DIR__ . '/include/header.php';
 ?>
-<section class="page-hero page-hero-quality" id="top">
-  <div class="container">
-    <div class="eyebrow"><span></span> OUR QUALITY APPROACH</div>
-    <h1>Good work starts <em>with care.</em></h1>
-    <p>A considered approach to materials, consistency and the details that matter.</p>
-    <p>Our priorities are material awareness, consistent workmanship and clear product information.</p>
-    <div class="page-hero-actions">
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> OUR QUALITY APPROACH</div>
+      <h1>Good work starts <em>with care.</em></h1>
+      <p class="lead">A considered approach to materials, consistency and the details that matter. Our priorities are material awareness, consistent workmanship and clear product information.</p>
+      <div class="hero-actions">
       <a class="btn btn-dark" href="contact.php">Ask a question <span>↗</span></a>
       <a class="btn btn-outline" href="products.php">View manufacturing</a>
+      </div>
+      <div class="hero-foot"><span class="spark">✦</span><span><b>Care in every detail</b><small>Thoughtful materials and clear information</small></span></div>
     </div>
+    <?php include __DIR__ . '/include/hero-slider.php'; ?>
   </div>
-  <div class="page-hero-badge"><span aria-hidden="true">✦</span><div><b>Manufacturing with purpose</b><small>Building materials for everyday spaces</small></div></div>
 </section>
 <?php include __DIR__ . '/include/facts-strip.php'; ?>
 <section class="section quality-intro">
@@ -50,7 +52,7 @@ include __DIR__ . '/include/header.php';
   <div class="container">
     <div class="compact-heading"><div class="eyebrow dark"><span></span> QUESTIONS WORTH ASKING</div><h2>Confirm the details <em>for your use.</em></h2></div>
     <div class="compact-grid">
-      <article class="compact-card"><img class="compact-card-image" src="assets/images/img2.jpeg" alt="Stacked red bricks"><span>01</span><h3>Product category</h3><p>Confirm which registered category your enquiry relates to.</p></article>
+      <article class="compact-card"><img class="compact-card-image" src="assets/images/img2.jpeg" alt="Stacked red bricks"><span>01</span><h3>Product category</h3><p>Confirm which product category your enquiry relates to.</p></article>
       <article class="compact-card"><img class="compact-card-image" src="assets/images/img3.jpeg" alt="Bathroom wall finished with ceramic tiles"><span>02</span><h3>Intended application</h3><p>Describe how you plan to use the material.</p></article>
       <article class="compact-card"><img class="compact-card-image" src="assets/images/img5.jpeg" alt="Tile showroom displays"><span>03</span><h3>Current information</h3><p>Ask for available specifications and current availability.</p></article>
     </div>
@@ -66,10 +68,11 @@ include __DIR__ . '/include/header.php';
 <section class="compact-section quality-links">
   <div class="container compact-split">
     <div><div class="eyebrow dark"><span></span> RELATED INFORMATION</div><h2>Explore our <em>business.</em></h2></div>
-    <p>See the registered manufacturing categories or read about the enterprise and its location.</p>
+    <p>See the manufacturing categories or read about the enterprise and its location.</p>
     <div class="compact-link-list"><a href="products.php">Manufacturing <b>↗</b></a><a href="about.php">About us <b>↗</b></a></div>
   </div>
 </section>
 <?php include __DIR__ . '/include/mission-vision.php'; ?>
 <section class="banner"><div class="container banner-inner"><div><div class="eyebrow"><span></span> HAVE A QUESTION?</div><h2>Let's talk about <em>your requirements.</em></h2><p>Contact us for current product details and availability.</p></div><a class="btn btn-gold" href="contact.php">Contact Us <span>↗</span></a></div></section>
+<?php include __DIR__ . '/include/shared-sections.php'; ?>
 <?php include __DIR__ . '/include/footer.php'; ?>

@@ -27,6 +27,6 @@
     <a class="to-top" href="#top">Back to top ↑</a>
   </div>
 </footer>
-<script src="assets/js/script.js?v=2"></script>
+<script src="assets/js/script.js?v=7"></script>
 </body>
 </html>

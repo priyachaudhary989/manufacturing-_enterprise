@@ -13,7 +13,7 @@ $activePage = $activePage ?? '';
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=15">
+  <link rel="stylesheet" href="assets/css/style.css?v=25">
 </head>
 <body class="<?= htmlspecialchars($pageClass ?? '', ENT_QUOTES, 'UTF-8') ?>">
 <div class="topbar">
@@ -21,7 +21,6 @@ $activePage = $activePage ?? '';
     <a href="tel:+917006291278">+91 7006291278</a>
     <a href="mailto:rajamirza1991@gmail.com">rajamirza1991@gmail.com</a>
     <span>144, Dhangri, Badhoon, Rajouri</span>
-    <span class="topbar-registration">Udyam Reg. No.: UDYAM-JK-16-0018049</span>
   </div>
 </div>
 <header class="header">
@@ -38,6 +37,16 @@ $activePage = $activePage ?? '';
       <a class="<?= $activePage === 'quality' ? 'active' : '' ?>" href="quality.php">Quality</a>
       <a class="<?= $activePage === 'gallery' ? 'active' : '' ?>" href="gallery.php">Gallery</a>
       <a class="<?= $activePage === 'contact' ? 'active' : '' ?>" href="contact.php">Contact Us</a>
+      <div class="nav-more">
+        <button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="more-navigation">
+          More <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-more-menu" id="more-navigation">
+          <a href="about.php#shabir-hussain">Director Profiles</a>
+          <a href="quality.php">Quality Approach</a>
+          <a href="index.php#common-questions">Common Questions</a>
+        </div>
+      </div>
       <a class="nav-button" href="contact.php">Enquire Now <span>↗</span></a>
     </nav>
   </div>

@@ -3,18 +3,20 @@ $pageTitle = 'Contact Us | Jarral & Bros';
 $activePage = 'contact';
 include __DIR__ . '/include/header.php';
 ?>
-<section class="page-hero page-hero-contact" id="top">
-  <div class="container">
-    <div class="eyebrow"><span></span> GET IN TOUCH</div>
-    <h1>Let's Talk <em>Business.</em></h1>
-    <p>For business enquiries and product information, contact us using the details below.</p>
-    <p>Send your enquiry through WhatsApp or call us at +91 7006291278.</p>
-    <div class="page-hero-actions">
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> GET IN TOUCH</div>
+      <h1>Let's Talk <em>Business.</em></h1>
+      <p class="lead">For business enquiries and product information, contact us using the details below. Send your enquiry through WhatsApp or call us at +91 7006291278.</p>
+      <div class="hero-actions">
       <a class="btn btn-dark" href="#whatsapp-enquiry">Send an enquiry <span>↗</span></a>
       <a class="btn btn-outline" href="tel:+917006291278">Call us</a>
+      </div>
+      <div class="hero-foot"><span class="spark">✦</span><span><b>We’re here to help</b><small>WhatsApp and phone enquiries welcome</small></span></div>
     </div>
+    <?php include __DIR__ . '/include/hero-slider.php'; ?>
   </div>
-  <div class="page-hero-badge"><span aria-hidden="true">✦</span><div><b>Manufacturing with purpose</b><small>Building materials for everyday spaces</small></div></div>
 </section>
 <?php include __DIR__ . '/include/facts-strip.php'; ?>
 <section class="section whatsapp-enquiry-section" id="whatsapp-enquiry">
@@ -72,7 +74,7 @@ include __DIR__ . '/include/header.php';
     <div class="contact-item"><span class="contact-icon">✉</span><div><small>EMAIL ADDRESS</small><p><a href="mailto:rajamirza1991@gmail.com">rajamirza1991@gmail.com</a></p></div></div>
   </div>
   <div class="business-panel"><div class="panel-top"><span>BUSINESS PROFILE</span><b>JB</b></div><h3>M/s Jarral &amp; Bros<br>Tile Manufacturing</h3>
-    <div class="profile-row"><span>Enterprise Type</span><b>Micro (2026–27)</b></div><div class="profile-row"><span>Major Activity</span><b>Manufacturing</b></div><div class="profile-row"><span>Udyam Registration</span><b>UDYAM-JK-16-0018049</b></div><div class="profile-row"><span>Registration Date</span><b>04 May 2026</b></div>
+    <div class="profile-row"><span>Business Activity</span><b>Manufacturing</b></div><div class="profile-row"><span>Business Location</span><b>Badhoon, Rajouri</b></div>
   </div>
 </div></section>
 <section class="compact-section contact-guide-section">
@@ -97,15 +99,15 @@ include __DIR__ . '/include/header.php';
 </section>
 <section class="compact-section contact-topics">
   <div class="container compact-split">
-    <div><div class="eyebrow dark"><span></span> BUSINESS ENQUIRIES</div><h2>Ask about our <em>registered activities.</em></h2></div>
+    <div><div class="eyebrow dark"><span></span> BUSINESS ENQUIRIES</div><h2>Ask about our <em>manufacturing activities.</em></h2></div>
     <div class="activity-tags"><span>Refractory products</span><span>Ceramic products</span><span>Concrete &amp; cement products</span></div>
     <a class="text-link" href="products.php">View manufacturing <b>↗</b></a>
   </div>
 </section>
-<section class="compact-section contact-registration">
+<section class="compact-section contact-activities">
   <div class="container compact-split">
-    <div><div class="eyebrow dark"><span></span> BUSINESS REGISTRATION</div><h2>Micro enterprise, <em>manufacturing activity.</em></h2></div>
-    <p>Udyam registration: UDYAM-JK-16-0018049. Registered on 04 May 2026.</p>
+    <div><div class="eyebrow dark"><span></span> BUSINESS ACTIVITY</div><h2>Manufacturing <em>building materials.</em></h2></div>
+    <p>Our manufacturing categories include refractory, ceramic, concrete and cement products.</p>
     <a class="text-link" href="about.php">About the enterprise <b>↗</b></a>
   </div>
 </section>
@@ -117,4 +119,5 @@ include __DIR__ . '/include/header.php';
   </div>
 </section>
 <?php include __DIR__ . '/include/mission-vision.php'; ?>
+<?php include __DIR__ . '/include/shared-sections.php'; ?>
 <?php include __DIR__ . '/include/footer.php'; ?>

@@ -15,12 +15,7 @@ include __DIR__ . '/include/header.php';
       </div>
       <div class="hero-foot"><span class="spark">✦</span><span><b>Manufacturing with purpose</b><small>Building materials for everyday spaces</small></span></div>
     </div>
-    <div class="hero-visual">
-      <div class="sun-disc"></div>
-      <img class="hero-image" src="assets/images/img15.jpeg" alt="Paved driveway at a house">
-      <div class="floating-card"><span class="mini-icon">✳</span><span><b>Registered MSME Enterprise</b><small>Micro · Manufacturing</small></span></div>
-      <div class="image-caption">MATERIALS THAT SHAPE SPACES</div>
-    </div>
+    <?php include __DIR__ . '/include/hero-slider.php'; ?>
   </div>
 </section>
 <section class="home-showcase">
@@ -30,11 +25,11 @@ include __DIR__ . '/include/header.php';
       <div>
         <div class="eyebrow dark"><span></span> DIRECTOR PROFILE</div>
         <h2>Strong materials.<br><em>Stronger foundations.</em></h2>
-        <p>Shabir Hussain is a Director of M/s Jarral &amp; Bros Tile Manufacturing, a registered Micro enterprise based in Badhoon, Rajouri.</p>
+        <p>Shabir Hussain is a Director of M/s Jarral &amp; Bros Tile Manufacturing, a manufacturing enterprise based in Badhoon, Rajouri.</p>
         <a class="text-link" href="about.php#shabir-hussain">View Shabir Hussain's profile <b>↗</b></a>
       </div>
     </article>
-  </div>
+  </div> 
 </section>
 <?php include __DIR__ . '/include/facts-strip.php'; ?>
 <section class="compact-section values-section">
@@ -62,4 +57,5 @@ include __DIR__ . '/include/header.php';
 </section>
 <?php include __DIR__ . '/include/mission-vision.php'; ?>
 <section class="banner"><div class="container banner-inner"><div><div class="eyebrow"><span></span> LET'S BUILD A CONNECTION</div><h2>Have a requirement?<br><em>We would love to hear from you.</em></h2><p>Connect with our business in Badhoon, Rajouri, Jammu &amp; Kashmir.</p></div><a class="btn btn-gold" href="contact.php">Contact Us <span>↗</span></a></div></section>
+<?php include __DIR__ . '/include/shared-sections.php'; ?>
 <?php include __DIR__ . '/include/footer.php'; ?>
